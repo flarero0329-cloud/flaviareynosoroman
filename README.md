@@ -1,2 +1,1 @@
 # flaviareynosoroman
-HOME
